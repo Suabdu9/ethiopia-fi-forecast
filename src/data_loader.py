@@ -47,3 +47,19 @@ def load_financial_data(path):
         )
 
         return pd.DataFrame()
+    
+
+
+def load_data():
+
+    data = pd.read_excel(
+        "../data/raw/ethiopia_fi_unified_data.xlsx",
+        sheet_name="ethiopia_fi_unified_data"
+    )
+
+    impact = pd.read_excel(
+        "../data/raw/ethiopia_fi_unified_data.xlsx",
+        sheet_name="Impact_sheet"
+    )
+
+    return data, impact
